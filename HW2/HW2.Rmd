@@ -1,3 +1,8 @@
+# Homework 2
+This is HW2
+
+# Homework 2
+
 ---
 title: "BIOS 512 Homework 2"
 output: pdf_document
